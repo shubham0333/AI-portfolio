@@ -1,0 +1,160 @@
+
+{
+  "name": "Shubham Shinde",
+  "headline": "Computer Science Graduate | Python & Full-Stack Developer",
+  "location": "Pune, Maharashtra, India",
+
+  "professional_summary": "Computer Science graduate (B.Tech, 2026) who builds Python backends and full-stack web applications. Interested in software development, Python and LLM-based applications.",
+
+  "contact": {
+    "email": "shindeshubham0333@gmail.com",
+    "github": "https://github.com/shubham0333",
+    "linkedin": null
+  },
+
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "college": "MIT School of Computing, MIT ADT University",
+      "location": "Pune",
+      "duration": "2022-2026",
+      "cgpa": "7.97/10"
+    },
+    {
+      "degree": "Higher Secondary Certificate",
+      "college": "Kedarling Junior College, Kadgaon",
+      "duration": "2020-2022",
+      "percentage": "82%"
+    },
+    {
+      "degree": "Secondary School Certificate",
+      "college": "S.S. High School, Nesari",
+      "year": "2020",
+      "percentage": "91.4%"
+    }
+  ],
+
+  "technical_skills": {
+    "languages": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "SQL",
+      "PHP"
+    ],
+    "backend": [
+      "FastAPI",
+      "Flask",
+      "REST APIs",
+      "JWT Authentication"
+    ],
+    "frontend": [
+      "React.js",
+      "HTML5",
+      "CSS3"
+    ],
+    "ai_llm": [
+      "LangChain",
+      "RAG",
+      "CrewAI",
+      "ChromaDB",
+      "Gemini API",
+      "Groq LLM",
+      "Prompt Engineering",
+      "Random Forest"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "fundamentals": [
+      "Data Structures and Algorithms",
+      "OOP",
+      "DBMS"
+    ]
+  },
+
+  "projects": [
+    {
+      "name": "AI Legal Assistant",
+      "technologies": [
+        "FastAPI",
+        "React",
+        "LangChain",
+        "Gemini API",
+        "ChromaDB",
+        "PostgreSQL"
+      ],
+      "description": "A full-stack legal assistant that analyzes legal documents and answers legal questions in multiple languages.",
+      "features": [
+        "Implemented RAG pipeline using LangChain and ChromaDB to ground answers in source documents.",
+        "Developed FastAPI REST endpoints with JWT authentication.",
+        "Used PostgreSQL for application data.",
+        "Integrated Gemini API with prompt engineering to draft complaints and legal notices based on user case context.",
+        "Built React frontend connected to FastAPI backend."
+      ]
+    },
+    {
+      "name": "DiagramX",
+      "technologies": [
+        "Flask",
+        "CrewAI",
+        "Groq LLM"
+      ],
+      "description": "An AI-powered web application that converts plain-text descriptions into diagrams.",
+      "features": [
+        "Supports flowchart diagrams.",
+        "Supports ER diagrams.",
+        "Supports sequence diagrams.",
+        "Supports class diagrams.",
+        "Supports state diagrams.",
+        "Uses CrewAI with a Groq-hosted LLM to generate diagrams.",
+        "Includes live output preview."
+      ]
+    },
+    {
+      "name": "RealNest - Real Estate Platform",
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Random Forest"
+      ],
+      "description": "A full-stack real estate platform with property listings, user authentication and buyer-owner interaction.",
+      "features": [
+        "Property listings.",
+        "User authentication.",
+        "Buyer-owner interaction.",
+        "Random Forest model for property price estimation using user inputs.",
+        "Chatbot for property search, questions and website navigation."
+      ]
+    }
+  ],
+
+  "certifications": [
+    {
+      "name": "Java Programming Training",
+      "issuer": "IIT Bombay"
+    },
+    {
+      "name": "AWS Academy Cloud Foundations",
+      "issuer": "AWS"
+    }
+  ],
+
+  "publication": [
+    {
+      "title": "A Real-Time Web-Based Academic Monitoring System for Students and Parents",
+      "publisher": "IJCRT"
+    }
+  ],
+
+  "target_roles": [
+    "Python Developer",
+    "Backend Developer",
+    "Full-Stack Developer",
+    "AI/LLM Application Developer"
+  ]
+}
